@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "JCbK1P00+Pc=",
+  "success": true,
+  "projectFilePath": "/Users/diren/RedisLearning/RedisLearning/RedisLearning.csproj",
+  "expectedPackageFiles": [
+    "/Users/diren/.nuget/packages/microsoft.aspnetcore.openapi/9.0.7/microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "/Users/diren/.nuget/packages/microsoft.extensions.caching.abstractions/9.0.7/microsoft.extensions.caching.abstractions.9.0.7.nupkg.sha512",
+    "/Users/diren/.nuget/packages/microsoft.extensions.caching.stackexchangeredis/9.0.7/microsoft.extensions.caching.stackexchangeredis.9.0.7.nupkg.sha512",
+    "/Users/diren/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/9.0.7/microsoft.extensions.dependencyinjection.abstractions.9.0.7.nupkg.sha512",
+    "/Users/diren/.nuget/packages/microsoft.extensions.logging.abstractions/9.0.7/microsoft.extensions.logging.abstractions.9.0.7.nupkg.sha512",
+    "/Users/diren/.nuget/packages/microsoft.extensions.options/9.0.7/microsoft.extensions.options.9.0.7.nupkg.sha512",
+    "/Users/diren/.nuget/packages/microsoft.extensions.primitives/9.0.7/microsoft.extensions.primitives.9.0.7.nupkg.sha512",
+    "/Users/diren/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512",
+    "/Users/diren/.nuget/packages/pipelines.sockets.unofficial/2.2.8/pipelines.sockets.unofficial.2.2.8.nupkg.sha512",
+    "/Users/diren/.nuget/packages/scalar.aspnetcore/2.11.10/scalar.aspnetcore.2.11.10.nupkg.sha512",
+    "/Users/diren/.nuget/packages/stackexchange.redis/2.10.1/stackexchange.redis.2.10.1.nupkg.sha512",
+    "/Users/diren/.nuget/packages/system.io.hashing/9.0.10/system.io.hashing.9.0.10.nupkg.sha512",
+    "/Users/diren/.nuget/packages/system.io.pipelines/5.0.1/system.io.pipelines.5.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
