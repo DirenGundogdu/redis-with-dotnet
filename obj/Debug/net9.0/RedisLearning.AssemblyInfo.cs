@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RedisLearning")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f525dbacb1325b4239b2d5442a011272e43bf04b")]
 [assembly: System.Reflection.AssemblyProductAttribute("RedisLearning")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RedisLearning")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
